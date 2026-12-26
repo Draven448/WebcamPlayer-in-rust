@@ -10,7 +10,7 @@ A fast, focused webcam and USB capture viewer for Linux, built in Rust with
 
 **Inspired by AMCap**, the classic Windows video capture app — reimagined as a
 tiny native desktop tool that just works: pick a device, see your video, grab a
-snapshot, done.
+snapshot, done. Completely free and no ads.
 
 ---
 
