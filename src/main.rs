@@ -413,6 +413,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     gst::init()?;
     let mut app = App { volume: 1.0, ..Default::default() };
     app.refresh();
-    eframe::run_native("CapView", Default::default(), Box::new(|_| Ok(Box::new(app))))?;
+
+    let icon = eframe::icon_data::from_png_bytes(include_bytes!("../assets/webcam.png"))?;
+    let options = eframe::NativeOptions {
+        viewport: egui::ViewportBuilder::default()
+            .with_app_id("webcam")
+            .with_icon(icon),
+        ..Default::default()
+    };
+
+    eframe::run_native("CapView", options, Box::new(|_| Ok(Box::new(app))))?;
     Ok(())
 }

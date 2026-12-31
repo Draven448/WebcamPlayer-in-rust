@@ -2,6 +2,9 @@
 name = "webcam"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.85"
+description = "View webcams and USB capture cards currently only on Linux"
+license = "GPL-3.0"
 
 [dependencies]
 eframe = "0.29"
@@ -14,3 +17,13 @@ image = { version = "0.25", default-features = false, features = ["png"] }
 # unusably slow at opt-level 0 for 1080p frames (~180-600 ms per frame).
 [profile.dev]
 opt-level = 2
+
+[package.metadata.deb]
+maintainer = "Martin"
+extended-description = "Viewer for USB capture cards and webcams."
+depends = "$auto, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-pulseaudio"
+assets = [
+  ["target/release/webcam", "usr/bin/", "755"],
+  ["assets/webcam.png", "usr/share/icons/hicolor/256x256/apps/", "644"],
+  ["assets/webcam.desktop", "usr/share/applications/", "644"],
+]

@@ -5,6 +5,7 @@
 ![egui](https://img.shields.io/badge/UI-egui-green)
 ![License](https://img.shields.io/badge/License-GPL--3.0-blue)
 
+
 A fast, focused webcam and USB capture viewer for Linux, built in Rust with
 [eframe/egui](https://github.com/emilk/egui) and GStreamer.
 

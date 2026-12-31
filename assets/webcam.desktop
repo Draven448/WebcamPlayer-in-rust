@@ -1,0 +1,10 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=CapView
+Comment=View webcams and capture cards
+Exec=webcam
+Icon=webcam
+StartupWMClass=webcam
+Terminal=false
+Categories=AudioVideo;Video;
